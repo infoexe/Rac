@@ -1,0 +1,2 @@
+<?php $__currentLoopData = preg_split('/\R{2,}/', trim((string) $text)); $__env->addLoop($__currentLoopData); foreach($__currentLoopData as $p): $__env->incrementLoopIndices(); $loop = $__env->getLastLoop(); ?> <?php if(trim($p) !== ''): ?><p><?php echo nl2br(e(trim($p))); ?></p><?php endif; ?> <?php endforeach; $__env->popLoop(); $loop = $__env->getLastLoop(); ?>
+<?php /**PATH C:\Rac\rac-laravel\rac-laravel\resources\views/site/partials/paras.blade.php ENDPATH**/ ?>

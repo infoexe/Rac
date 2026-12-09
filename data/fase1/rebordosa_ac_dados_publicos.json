@@ -1,0 +1,1421 @@
+{
+  "_meta": {
+    "clube": "Rebordosa Atlético Clube",
+    "gerado_em": "2026-12-07",
+    "fase": "Fase 1 - recolha de informação pública",
+    "legenda_estado": {
+      "Confirmado": "Fonte oficial ou duas fontes independentes",
+      "Fonte única": "Uma fonte de imprensa ou dados credível",
+      "Desatualizado, a confirmar": "Era verdade na data da fonte; pode ter mudado",
+      "A confirmar pela direção": "Contraditório ou sem fonte pública"
+    },
+    "fontes_nao_acessiveis": [
+      "Instagram @rebordosa_ac",
+      "Facebook oficial",
+      "LinkedIn",
+      "zerozero.pt",
+      "AF Porto",
+      "FPF (resultados.fpf.pt)"
+    ],
+    "menores": "Nenhum dado pessoal de atletas de formação foi recolhido.",
+    "dossier": "https://claude.ai/artifact/Mq2PJrH2mPzofssKu2zG5b"
+  },
+  "01_historia": {
+    "resumo": {
+      "valor": "Clube de Rebordosa (Paredes) fundado em 1966, filiado na AF Porto. Jogou 15 épocas na III Divisão nacional entre 1990/91 e 2011/12 e está no Campeonato de Portugal (4.º escalão).",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rebordosa_A.C.",
+          "nome": "Wikipédia EN",
+          "consultado_em": "2026-12-07"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rebordosa_Atl%C3%A9tico_Clube",
+          "nome": "Wikipédia PT",
+          "consultado_em": "2026-12-07"
+        },
+        {
+          "url": "https://averdade.com/4495043164/rebordosa-ac-entra-a-perder-no-campeonato-de-portugal/",
+          "nome": "A Verdade, ago 2026",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    "alcunha": {
+      "valor": "Os marceneiros",
+      "estado": "Fonte única",
+      "fontes": [
+        {
+          "url": "https://www.abola.pt/noticias/garantiram-a-fase-de-subida-a-liga-3-sem-derrotas-e-com-seis-jornadas-por-jogar-2026030211284015212",
+          "nome": "A Bola, 2 mar 2026",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    "primeiro_campo": {
+      "valor": "Campo Fernando Santos (pelado)",
+      "estado": "Fonte única",
+      "fontes": [
+        {
+          "url": "https://www.abola.pt/noticias/mais-de-20-anos-a-frente-do-rebordosa-objetivo-e-a-subida-a-liga-3-2025101920211254600",
+          "nome": "A Bola, 30 out 2025",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    "lacuna": "História de 1966 a 1990 sem fonte pública; depende dos arquivos do clube."
+  },
+  "02_fundacao": {
+    "data": {
+      "valor": "1966-05-20",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://www.verdadeiroolhar.pt/inaugurado-relvado-sintetico-do-rebordosa-ac/",
+          "nome": "Verdadeiro Olhar, 19 out 2015",
+          "consultado_em": "2026-12-07"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Rebordosa_A.C.",
+          "nome": "Wikipédia EN",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    "constituicao_legal": {
+      "valor": "1966-09-05",
+      "estado": "Fonte única",
+      "fontes": [
+        {
+          "url": "https://www.iberinform.pt/empresa/62002502/rebordosa-atletico-clube",
+          "nome": "Iberinform",
+          "consultado_em": "2026-12-07"
+        }
+      ],
+      "nota": "Data de registo legal, distinta da data de fundação"
+    }
+  },
+  "03_acontecimentos": [
+    {
+      "data": "1966-05-20",
+      "evento": "Fundação do clube",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://www.verdadeiroolhar.pt/inaugurado-relvado-sintetico-do-rebordosa-ac/",
+          "nome": "Verdadeiro Olhar, 19 out 2015",
+          "consultado_em": "2026-12-07"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Rebordosa_A.C.",
+          "nome": "Wikipédia EN",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "data": "1990/91-1996/97",
+      "evento": "III Divisão, Série B; descida em 1996/97",
+      "estado": "Fonte única",
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rebordosa_A.C.",
+          "nome": "Wikipédia EN",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "data": "1997/98-1999/00",
+      "evento": "Distritais AF Porto (Honra); subida no fim de 1999/00",
+      "estado": "Fonte única",
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rebordosa_A.C.",
+          "nome": "Wikipédia EN",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "data": "2000/01-2011/12",
+      "evento": "III Divisão, Série B (1.º na 1.ª fase em 2008/09)",
+      "estado": "Fonte única",
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rebordosa_A.C.",
+          "nome": "Wikipédia EN",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "data": "2001",
+      "evento": "Inauguração do estádio do Monte de Azevido",
+      "estado": "A confirmar pela direção",
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rebordosa_Atl%C3%A9tico_Clube",
+          "nome": "Wikipédia PT",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "data": "2015-10",
+      "evento": "Inauguração do 1.º relvado sintético",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://www.verdadeiroolhar.pt/inaugurado-relvado-sintetico-do-rebordosa-ac/",
+          "nome": "Verdadeiro Olhar, 19 out 2015",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "data": "2020-12-04",
+      "evento": "Nova iluminação do Estádio Manuel Moreira",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://oparedense.pt/rebordosa-inaugurou-nova-iluminacao-do-estadio-manuel-moreira/",
+          "nome": "O Paredense, 10 dez 2020",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "data": "2021/22",
+      "evento": "Subida ao Campeonato de Portugal",
+      "estado": "Fonte única",
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rebordosa_A.C.",
+          "nome": "Wikipédia EN",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "data": "2023-08",
+      "evento": "Requalificação da bancada central",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://novumcanal.pt/2023/08/obras-no-estadio-do-rebordosa-inauguradas/",
+          "nome": "Novum Canal, 26 ago 2023",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "data": "2023-10-19",
+      "evento": "Taça de Portugal: Rebordosa 0-2 SC Braga, em Azevido",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://www.abola.pt/noticias/sc-braga-passa-em-rebordosa-com-golos-de-rony-lopes-e-djalo-2023101920555352349",
+          "nome": "A Bola, 19 out 2023",
+          "consultado_em": "2026-12-07"
+        },
+        {
+          "url": "https://www.abola.pt/noticias/sc-braga-jogo-da-taca-sera-em-rebordosa-2023101115012464408",
+          "nome": "A Bola, 11 out 2023",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "data": "2024/25",
+      "evento": "Oitavos de final da Taça de Portugal",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://www.record.pt/futebol/futebol-nacional/taca-de-portugal/detalhe/sp-covilha-rebordosa-2-3-equipa-do-campeonato-de-portugal-segue-para-os-oitavos-da-taca",
+          "nome": "Record, 24 nov 2024",
+          "consultado_em": "2026-12-07"
+        },
+        {
+          "url": "https://www.abola.pt/noticias/taca-de-portugal-tirsense-e-sao-joao-de-ver-avancam-para-os-quartos-2024122116243486596",
+          "nome": "A Bola, 21 dez 2024",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "data": "2025-10-05",
+      "evento": "Inauguração do 2.º sintético (formação)",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://progressodeparedes.com.pt/rebordosa-atletico-clube-inaugurou-novo-campo-sintetico-dedicado-a-formacao-jovem/",
+          "nome": "O Progresso de Paredes, 6 out 2025",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "data": "2025/26",
+      "evento": "1.º na fase regular da Série B; 4.º no grupo de subida à Liga 3",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Campeonato_de_Portugal",
+          "nome": "Wikipédia EN, CP 2025-26",
+          "consultado_em": "2026-12-07"
+        },
+        {
+          "url": "https://www.record.pt/futebol/futebol-nacional/campeonato-de-portugal/amp/vitor-gambito-termina-ligacao-ao-rebordosa",
+          "nome": "Record, jun 2026",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "data": "2026-06-01",
+      "evento": "Assembleia geral eleitoral",
+      "estado": "Fonte única",
+      "fontes": [
+        {
+          "url": "https://oparedense.pt/rebordosa-ac-convoca-eleicoes-para-1-de-junho/",
+          "nome": "O Paredense, mai 2026",
+          "consultado_em": "2026-12-07"
+        }
+      ],
+      "nota": "Resultado não encontrado"
+    },
+    {
+      "data": "2026-06-10",
+      "evento": "Eurico Couto anunciado como treinador",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://radiojornalfm.pt/eurico-couto-e-o-novo-treinador-do-rebordosa-atletico-clube-para-a-epoca-2026-27/",
+          "nome": "Rádio Jornal FM, 10 jun 2026",
+          "consultado_em": "2026-12-07"
+        },
+        {
+          "url": "https://www.marcoensefm.com/desporto/futebol-rebordosa-ac-entrega-equipa-a-eurico-couto-ja-o-tinhamos-tentado-contratar-por-duas-vezes-c-audio/",
+          "nome": "Marcoense FM, 10 jun 2026",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "04_dirigentes": [
+    {
+      "nome": "Joaquim Barbosa",
+      "cargo": "Presidente da Direção",
+      "inicio": "1997/98",
+      "fim": null,
+      "estado": "A confirmar pela direção",
+      "fontes": [
+        {
+          "url": "https://www.abola.pt/noticias/mais-de-20-anos-a-frente-do-rebordosa-objetivo-e-a-subida-a-liga-3-2025101920211254600",
+          "nome": "A Bola, 30 out 2025",
+          "consultado_em": "2026-12-07"
+        },
+        {
+          "url": "https://www.marcoensefm.com/desporto/futebol-rebordosa-ac-entrega-equipa-a-eurico-couto-ja-o-tinhamos-tentado-contratar-por-duas-vezes-c-audio/",
+          "nome": "Marcoense FM, 10 jun 2026",
+          "consultado_em": "2026-12-07"
+        }
+      ],
+      "nota": "Disse em out 2025 que não se recandidataria em jun 2026; continuava citado como presidente a 10 jun 2026. Antes: vogal 1978-1988 e chefe de departamento 1996/97."
+    },
+    {
+      "nome": "Antónia Salomé Silva Santos",
+      "cargo": "Presidente da Mesa da Assembleia Geral",
+      "inicio": null,
+      "fim": null,
+      "estado": "Fonte única",
+      "fontes": [
+        {
+          "url": "https://oparedense.pt/rebordosa-ac-convoca-eleicoes-para-1-de-junho/",
+          "nome": "O Paredense, mai 2026",
+          "consultado_em": "2026-12-07"
+        }
+      ],
+      "nota": "Em funções em maio de 2026"
+    },
+    {
+      "nome": "Albano Silva",
+      "cargo": "Tesoureiro",
+      "inicio": null,
+      "fim": null,
+      "estado": "Desatualizado, a confirmar",
+      "fontes": [
+        {
+          "url": "https://www.verdadeiroolhar.pt/inaugurado-relvado-sintetico-do-rebordosa-ac/",
+          "nome": "Verdadeiro Olhar, 19 out 2015",
+          "consultado_em": "2026-12-07"
+        }
+      ],
+      "nota": "Em funções em out 2015"
+    }
+  ],
+  "05_conquistas": {
+    "titulos": [],
+    "estado": "A confirmar pela direção",
+    "nota": "Nenhum título oficial encontrado em fonte pública. Melhor resultado recente: 1.º na fase regular da Série B do CP 2025/26 (58 pts, 17V 7E 2D).",
+    "fontes": [
+      {
+        "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Campeonato_de_Portugal",
+        "nome": "Wikipédia EN, CP 2025-26",
+        "consultado_em": "2026-12-07"
+      }
+    ]
+  },
+  "06_competicoes": [
+    {
+      "epoca": "2026/27",
+      "competicao": "Campeonato de Portugal, Série A",
+      "resultado": "Em curso: 11 pts em 10 jornadas (2V 5E 3D)",
+      "estado": "Fonte única",
+      "fontes": [
+        {
+          "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+          "nome": "BeSoccer (agregador)",
+          "consultado_em": "2026-12-07"
+        },
+        {
+          "url": "https://novumcanal.pt/2026/10/rebordosa-ac-goleia-vinhais-por-8-0-na-sexta-jornada-do-campeonato-de-portugal/",
+          "nome": "Novum Canal, 25 out 2026",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "epoca": "2026/27",
+      "competicao": "Taça de Portugal",
+      "resultado": "1.ª eliminatória (eliminado nos penáltis pelo Alpendorada)",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://progressodeparedes.com.pt/taca-de-portugal-paredes-e-marco-seguem-em-frente-rebordosa-e-pacos-ficam-pelo-caminho/",
+          "nome": "O Progresso de Paredes, 31 ago 2026",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "epoca": "2025/26",
+      "competicao": "Campeonato de Portugal, Série B",
+      "resultado": "1.º fase regular; 4.º grupo de subida",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Campeonato_de_Portugal",
+          "nome": "Wikipédia EN, CP 2025-26",
+          "consultado_em": "2026-12-07"
+        },
+        {
+          "url": "https://www.record.pt/futebol/futebol-nacional/campeonato-de-portugal/amp/vitor-gambito-termina-ligacao-ao-rebordosa",
+          "nome": "Record, jun 2026",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "epoca": "2025/26",
+      "competicao": "Taça de Portugal",
+      "resultado": "2.ª eliminatória (0-1 Atlético, 21 set 2025)",
+      "estado": "Fonte única",
+      "fontes": [
+        {
+          "url": "https://www.abola.pt/noticias/garantiram-a-fase-de-subida-a-liga-3-sem-derrotas-e-com-seis-jornadas-por-jogar-2026030211284015212",
+          "nome": "A Bola, 2 mar 2026",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "epoca": "2024/25",
+      "competicao": "Campeonato de Portugal, Série A",
+      "resultado": "4.º lugar",
+      "estado": "Fonte única",
+      "fontes": [
+        {
+          "url": "https://www.abola.pt/noticias/mais-de-20-anos-a-frente-do-rebordosa-objetivo-e-a-subida-a-liga-3-2025101920211254600",
+          "nome": "A Bola, 30 out 2025",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "epoca": "2024/25",
+      "competicao": "Taça de Portugal",
+      "resultado": "Oitavos de final",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://www.record.pt/futebol/futebol-nacional/taca-de-portugal/detalhe/sp-covilha-rebordosa-2-3-equipa-do-campeonato-de-portugal-segue-para-os-oitavos-da-taca",
+          "nome": "Record, 24 nov 2024",
+          "consultado_em": "2026-12-07"
+        },
+        {
+          "url": "https://www.abola.pt/noticias/taca-de-portugal-tirsense-e-sao-joao-de-ver-avancam-para-os-quartos-2024122116243486596",
+          "nome": "A Bola, 21 dez 2024",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "epoca": "2023/24",
+      "competicao": "Taça de Portugal",
+      "resultado": "3.ª eliminatória (0-2 SC Braga)",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://www.abola.pt/noticias/sc-braga-passa-em-rebordosa-com-golos-de-rony-lopes-e-djalo-2023101920555352349",
+          "nome": "A Bola, 19 out 2023",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "epoca": "1990/91-2011/12",
+      "competicao": "III Divisão",
+      "resultado": "15 épocas",
+      "estado": "Fonte única",
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rebordosa_Atl%C3%A9tico_Clube",
+          "nome": "Wikipédia PT",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "07_estadio_manuel_moreira": {
+    "localizacao": {
+      "valor": "Complexo Desportivo de Azevido (Monte de Azevido), Rebordosa",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://oparedense.pt/rebordosa-inaugurou-nova-iluminacao-do-estadio-manuel-moreira/",
+          "nome": "O Paredense, 10 dez 2020",
+          "consultado_em": "2026-12-07"
+        },
+        {
+          "url": "https://www.abola.pt/noticias/sc-braga-passa-em-rebordosa-com-golos-de-rony-lopes-e-djalo-2023101920555352349",
+          "nome": "A Bola, 19 out 2023",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    "lotacao": {
+      "valor": null,
+      "estado": "A confirmar pela direção",
+      "fontes": [
+        {
+          "url": "https://www.abola.pt/noticias/mais-de-20-anos-a-frente-do-rebordosa-objetivo-e-a-subida-a-liga-3-2025101920211254600",
+          "nome": "A Bola, 30 out 2025",
+          "consultado_em": "2026-12-07"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Rebordosa_A.C.",
+          "nome": "Wikipédia EN",
+          "consultado_em": "2026-12-07"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rebordosa_Atl%C3%A9tico_Clube",
+          "nome": "Wikipédia PT",
+          "consultado_em": "2026-12-07"
+        }
+      ],
+      "nota": "Valores públicos: ~8 000 lugares sentados (presidente, 2025); 9 000 (Wikipédia EN); 12 000 (Wikipédia PT)"
+    },
+    "inauguracao": {
+      "valor": "2001",
+      "estado": "A confirmar pela direção",
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rebordosa_Atl%C3%A9tico_Clube",
+          "nome": "Wikipédia PT",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    "piso": {
+      "valor": null,
+      "estado": "A confirmar pela direção",
+      "fontes": []
+    },
+    "obras": [
+      {
+        "valor": "Nova iluminação, 1.ª fase inaugurada a 2020-12-04",
+        "estado": "Confirmado",
+        "fontes": [
+          {
+            "url": "https://oparedense.pt/rebordosa-inaugurou-nova-iluminacao-do-estadio-manuel-moreira/",
+            "nome": "O Paredense, 10 dez 2020",
+            "consultado_em": "2026-12-07"
+          }
+        ]
+      },
+      {
+        "valor": "Requalificação da bancada central (cadeiras, camarotes, som, ecrã LED), ago 2023",
+        "estado": "Confirmado",
+        "fontes": [
+          {
+            "url": "https://novumcanal.pt/2023/08/obras-no-estadio-do-rebordosa-inauguradas/",
+            "nome": "Novum Canal, 26 ago 2023",
+            "consultado_em": "2026-12-07"
+          }
+        ]
+      }
+    ],
+    "origem_do_nome": {
+      "valor": null,
+      "estado": "A confirmar pela direção",
+      "fontes": [],
+      "nota": "Nenhuma fonte explica quem foi Manuel Moreira"
+    }
+  },
+  "08_complexo_azevido": {
+    "campos_publicos": [
+      {
+        "valor": "Estádio Manuel Moreira (campo principal)",
+        "estado": "Confirmado",
+        "fontes": [
+          {
+            "url": "https://oparedense.pt/rebordosa-inaugurou-nova-iluminacao-do-estadio-manuel-moreira/",
+            "nome": "O Paredense, 10 dez 2020",
+            "consultado_em": "2026-12-07"
+          }
+        ]
+      },
+      {
+        "valor": "1.º sintético, inaugurado out 2015, ~215 000 EUR (150 000 EUR da Câmara de Paredes)",
+        "estado": "Confirmado",
+        "fontes": [
+          {
+            "url": "https://www.verdadeiroolhar.pt/inaugurado-relvado-sintetico-do-rebordosa-ac/",
+            "nome": "Verdadeiro Olhar, 19 out 2015",
+            "consultado_em": "2026-12-07"
+          }
+        ]
+      },
+      {
+        "valor": "2.º sintético (formação), inaugurado 2025-10-05, 331 545,20 EUR financiados pelo Município de Paredes",
+        "estado": "Confirmado",
+        "fontes": [
+          {
+            "url": "https://progressodeparedes.com.pt/rebordosa-atletico-clube-inaugurou-novo-campo-sintetico-dedicado-a-formacao-jovem/",
+            "nome": "O Progresso de Paredes, 6 out 2025",
+            "consultado_em": "2026-12-07"
+          },
+          {
+            "url": "https://valsousatv.sapo.pt/2024/12/23/camara-de-paredes-investe-17-milhoes-de-euros-em-novos-campos-sinteticos-para-clubes-desportivos/",
+            "nome": "Vale do Sousa TV, 23 dez 2024",
+            "consultado_em": "2026-12-07"
+          }
+        ]
+      }
+    ],
+    "configuracao_plataforma": {
+      "nota": "Configuração obrigatória definida pelo clube, independente das fontes online",
+      "campos": [
+        {
+          "numero": 1,
+          "nome": "Campo n.º 1",
+          "piso": "Relva"
+        },
+        {
+          "numero": 2,
+          "nome": "Campo n.º 2",
+          "piso": "Sintético"
+        },
+        {
+          "numero": 3,
+          "nome": "Campo n.º 3",
+          "piso": "Sintético"
+        }
+      ]
+    }
+  },
+  "09_fotografias": {
+    "recolhidas": [],
+    "estado": "A confirmar pela direção",
+    "nota": "Nenhuma fotografia descarregada. As imagens públicas vêm das redes do clube ou de agências, sem licença de reutilização. Usar só imagens autorizadas; nenhuma imagem de menores sem autorização escrita."
+  },
+  "10_emblema": {
+    "valor": null,
+    "estado": "A confirmar pela direção",
+    "fontes": [],
+    "nota": "Sem descrição pública; pedir ficheiro vetorial à direção"
+  },
+  "11_cores": {
+    "valor": [
+      "azul",
+      "branco"
+    ],
+    "estado": "A confirmar pela direção",
+    "fontes": [
+      {
+        "url": "https://www.footballkitarchive.com/rebordosa-ac-2024-25-third-kit/287834",
+        "nome": "Football Kit Archive",
+        "consultado_em": "2026-12-07"
+      }
+    ],
+    "nota": "Azul e branco segundo o pedido do clube; nenhuma fonte pública confirma. O 3.º equipamento 2024/25 era vermelho e branco."
+  },
+  "12_patrocinadores": [
+    {
+      "nome": "A Celer - Cooperativa de Eletrificação de Rebordosa",
+      "tipo": "Patrocinador",
+      "estado": "Desatualizado, a confirmar",
+      "fontes": [
+        {
+          "url": "https://www.verdadeiroolhar.pt/inaugurado-relvado-sintetico-do-rebordosa-ac/",
+          "nome": "Verdadeiro Olhar, 19 out 2015",
+          "consultado_em": "2026-12-07"
+        }
+      ],
+      "nota": "Grande patrocinador em 2015"
+    },
+    {
+      "nome": "MartinSport",
+      "tipo": "Fornecedor de equipamentos (2024/25)",
+      "estado": "Fonte única",
+      "fontes": [
+        {
+          "url": "https://www.footballkitarchive.com/rebordosa-ac-2024-25-third-kit/287834",
+          "nome": "Football Kit Archive",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "nome": "Município de Paredes",
+      "tipo": "Parceiro institucional",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://progressodeparedes.com.pt/rebordosa-atletico-clube-inaugurou-novo-campo-sintetico-dedicado-a-formacao-jovem/",
+          "nome": "O Progresso de Paredes, 6 out 2025",
+          "consultado_em": "2026-12-07"
+        },
+        {
+          "url": "https://valsousatv.sapo.pt/2024/12/23/camara-de-paredes-investe-17-milhoes-de-euros-em-novos-campos-sinteticos-para-clubes-desportivos/",
+          "nome": "Vale do Sousa TV, 23 dez 2024",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "nome": "Junta de Freguesia de Rebordosa",
+      "tipo": "Parceiro institucional",
+      "estado": "Fonte única",
+      "fontes": [
+        {
+          "url": "https://oparedense.pt/rebordosa-inaugurou-nova-iluminacao-do-estadio-manuel-moreira/",
+          "nome": "O Paredense, 10 dez 2020",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "13_equipas_seniores": [
+    {
+      "equipa": "Sénior masculina",
+      "competicao": "Campeonato de Portugal, Série A",
+      "epoca": "2026/27",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://averdade.com/4495043164/rebordosa-ac-entra-a-perder-no-campeonato-de-portugal/",
+          "nome": "A Verdade, ago 2026",
+          "consultado_em": "2026-12-07"
+        }
+      ],
+      "nota": "Plantel apresentado a 2026-08-02 na Praça das Comunidades; lista de jogadores não recolhida",
+      "fontes_extra": [
+        {
+          "url": "https://valsousatv.sapo.pt/tag/rebordosa/",
+          "nome": "Vale do Sousa TV (etiqueta Rebordosa)",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "14_formacao": {
+    "atletas": {
+      "valor": "Mais de 200 jovens atletas (out 2025)",
+      "estado": "Fonte única",
+      "fontes": [
+        {
+          "url": "https://progressodeparedes.com.pt/rebordosa-atletico-clube-inaugurou-novo-campo-sintetico-dedicado-a-formacao-jovem/",
+          "nome": "O Progresso de Paredes, 6 out 2025",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    "nota": "Nenhum dado pessoal de menores recolhido."
+  },
+  "15_escaloes": [
+    {
+      "escalao": "Sub-13 (Juniores D)",
+      "estado": "Desatualizado, a confirmar",
+      "fontes": [
+        {
+          "url": "https://repositorio.utad.pt/handle/10348/7851",
+          "nome": "Repositório UTAD",
+          "consultado_em": "2026-12-07"
+        }
+      ],
+      "nota": "Existia em 2015/16"
+    },
+    {
+      "escalao": "Veteranos",
+      "estado": "A confirmar pela direção",
+      "fontes": [
+        {
+          "url": "https://www.zerozero.pt/equipa/rebordosa-ac/220864",
+          "nome": "zerozero (título de pesquisa, página não lida)",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "16_treinadores": [
+    {
+      "nome": "Eurico Couto",
+      "funcao": "Treinador principal - sénior",
+      "periodo": "Desde jun 2026",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://radiojornalfm.pt/eurico-couto-e-o-novo-treinador-do-rebordosa-atletico-clube-para-a-epoca-2026-27/",
+          "nome": "Rádio Jornal FM, 10 jun 2026",
+          "consultado_em": "2026-12-07"
+        },
+        {
+          "url": "https://www.marcoensefm.com/desporto/futebol-rebordosa-ac-entrega-equipa-a-eurico-couto-ja-o-tinhamos-tentado-contratar-por-duas-vezes-c-audio/",
+          "nome": "Marcoense FM, 10 jun 2026",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "nome": "Vítor Gamito",
+      "funcao": "Treinador principal - sénior",
+      "periodo": "2024/25-2025/26",
+      "estado": "Confirmado",
+      "fontes": [
+        {
+          "url": "https://www.record.pt/futebol/futebol-nacional/campeonato-de-portugal/amp/vitor-gambito-termina-ligacao-ao-rebordosa",
+          "nome": "Record, jun 2026",
+          "consultado_em": "2026-12-07"
+        },
+        {
+          "url": "https://www.record.pt/futebol/futebol-nacional/taca-de-portugal/detalhe/sp-covilha-rebordosa-2-3-equipa-do-campeonato-de-portugal-segue-para-os-oitavos-da-taca",
+          "nome": "Record, 24 nov 2024",
+          "consultado_em": "2026-12-07"
+        }
+      ],
+      "nota": "65 jogos: 35V 14E 16D"
+    }
+  ],
+  "17_noticias": [
+    {
+      "data": "2026-10-25",
+      "titulo": "Rebordosa AC goleia Vinhais por 8-0 na sexta jornada",
+      "fontes": [
+        {
+          "url": "https://novumcanal.pt/2026/10/rebordosa-ac-goleia-vinhais-por-8-0-na-sexta-jornada-do-campeonato-de-portugal/",
+          "nome": "Novum Canal, 25 out 2026",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "data": "2026-08-31",
+      "titulo": "Taça de Portugal: Rebordosa eliminado pelo Alpendorada nos penáltis",
+      "fontes": [
+        {
+          "url": "https://progressodeparedes.com.pt/taca-de-portugal-paredes-e-marco-seguem-em-frente-rebordosa-e-pacos-ficam-pelo-caminho/",
+          "nome": "O Progresso de Paredes, 31 ago 2026",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "data": "2026-08-16",
+      "titulo": "Rebordosa AC entra a perder no Campeonato de Portugal",
+      "fontes": [
+        {
+          "url": "https://averdade.com/4495043164/rebordosa-ac-entra-a-perder-no-campeonato-de-portugal/",
+          "nome": "A Verdade, ago 2026",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "data": "2026-08-02",
+      "titulo": "Apresentação do plantel na Praça das Comunidades",
+      "fontes": [
+        {
+          "url": "https://valsousatv.sapo.pt/tag/rebordosa/",
+          "nome": "Vale do Sousa TV (etiqueta Rebordosa)",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "data": "2026-06-10",
+      "titulo": "Eurico Couto é o novo treinador",
+      "fontes": [
+        {
+          "url": "https://radiojornalfm.pt/eurico-couto-e-o-novo-treinador-do-rebordosa-atletico-clube-para-a-epoca-2026-27/",
+          "nome": "Rádio Jornal FM, 10 jun 2026",
+          "consultado_em": "2026-12-07"
+        },
+        {
+          "url": "https://www.marcoensefm.com/desporto/futebol-rebordosa-ac-entrega-equipa-a-eurico-couto-ja-o-tinhamos-tentado-contratar-por-duas-vezes-c-audio/",
+          "nome": "Marcoense FM, 10 jun 2026",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "data": "2026-03-02",
+      "titulo": "Rebordosa garante fase de subida à Liga 3 sem derrotas",
+      "fontes": [
+        {
+          "url": "https://www.abola.pt/noticias/garantiram-a-fase-de-subida-a-liga-3-sem-derrotas-e-com-seis-jornadas-por-jogar-2026030211284015212",
+          "nome": "A Bola, 2 mar 2026",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "data": "2025-10-06",
+      "titulo": "Inaugurado novo campo sintético para a formação",
+      "fontes": [
+        {
+          "url": "https://progressodeparedes.com.pt/rebordosa-atletico-clube-inaugurou-novo-campo-sintetico-dedicado-a-formacao-jovem/",
+          "nome": "O Progresso de Paredes, 6 out 2025",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "18_calendario_resultados": {
+    "epoca": "2026/27",
+    "resultados": [
+      {
+        "data": "2026-08-16",
+        "competicao": "Campeonato de Portugal - J1",
+        "visitado": "Rebordosa",
+        "visitante": "Tirsense",
+        "golos_visitado": 0,
+        "golos_visitante": 1,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ]
+      },
+      {
+        "data": "2026-08-23",
+        "competicao": "Campeonato de Portugal - J2",
+        "visitado": "Chaves B",
+        "visitante": "Rebordosa",
+        "golos_visitado": 1,
+        "golos_visitante": 0,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ]
+      },
+      {
+        "data": "2026-08-30",
+        "competicao": "Taça de Portugal - 1.ª eliminatória",
+        "visitado": "Rebordosa",
+        "visitante": "Alpendorada",
+        "golos_visitado": 1,
+        "golos_visitante": 1,
+        "estado": "Confirmado",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          },
+          {
+            "url": "https://progressodeparedes.com.pt/taca-de-portugal-paredes-e-marco-seguem-em-frente-rebordosa-e-pacos-ficam-pelo-caminho/",
+            "nome": "O Progresso de Paredes, 31 ago 2026",
+            "consultado_em": "2026-12-07"
+          }
+        ],
+        "nota": "Eliminado 4-5 nos penáltis após prolongamento; BeSoccer indica 2-2, O Progresso de Paredes indica 1-1"
+      },
+      {
+        "data": "2026-09-06",
+        "competicao": "Campeonato de Portugal - J3",
+        "visitado": "Rebordosa",
+        "visitante": "Vila Meã",
+        "golos_visitado": 1,
+        "golos_visitante": 0,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ]
+      },
+      {
+        "data": "2026-09-27",
+        "competicao": "Campeonato de Portugal - J4",
+        "visitado": "Os Limianos",
+        "visitante": "Rebordosa",
+        "golos_visitado": 1,
+        "golos_visitante": 1,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ]
+      },
+      {
+        "data": "2026-10-11",
+        "competicao": "Campeonato de Portugal - J5",
+        "visitado": "Ponte da Barca",
+        "visitante": "Rebordosa",
+        "golos_visitado": 0,
+        "golos_visitante": 0,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ]
+      },
+      {
+        "data": "2026-10-25",
+        "competicao": "Campeonato de Portugal - J6",
+        "visitado": "Rebordosa",
+        "visitante": "Vinhais",
+        "golos_visitado": 8,
+        "golos_visitante": 0,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ]
+      },
+      {
+        "data": "2026-11-01",
+        "competicao": "Campeonato de Portugal - J7",
+        "visitado": "Celoricense",
+        "visitante": "Rebordosa",
+        "golos_visitado": 0,
+        "golos_visitante": 0,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ]
+      },
+      {
+        "data": "2026-11-08",
+        "competicao": "Campeonato de Portugal - J8",
+        "visitado": "Rebordosa",
+        "visitante": "Brito SC",
+        "golos_visitado": 1,
+        "golos_visitante": 1,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ]
+      },
+      {
+        "data": "2026-11-28",
+        "competicao": "Campeonato de Portugal - J9",
+        "visitado": "SC Braga B",
+        "visitante": "Rebordosa",
+        "golos_visitado": 3,
+        "golos_visitante": 3,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ]
+      },
+      {
+        "data": "2026-12-06",
+        "competicao": "Campeonato de Portugal - J10",
+        "visitado": "Rebordosa",
+        "visitante": "Maia Lidador",
+        "golos_visitado": 0,
+        "golos_visitante": 1,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ]
+      }
+    ],
+    "proximos_jogos": [
+      {
+        "data": "2026-12-13",
+        "competicao": "Campeonato de Portugal - J11",
+        "visitado": "Bragança",
+        "visitante": "Rebordosa",
+        "hora": null,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ],
+        "nota": "Data provisória; hora por confirmar na FPF"
+      },
+      {
+        "data": "2026-12-20",
+        "competicao": "Campeonato de Portugal - J12",
+        "visitado": "Rebordosa",
+        "visitante": "Montalegre",
+        "hora": null,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ],
+        "nota": "Data provisória; hora por confirmar na FPF"
+      },
+      {
+        "data": "2027-01-10",
+        "competicao": "Campeonato de Portugal - J13",
+        "visitado": "Maria da Fonte",
+        "visitante": "Rebordosa",
+        "hora": null,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ],
+        "nota": "Data provisória; hora por confirmar na FPF"
+      },
+      {
+        "data": "2027-01-17",
+        "competicao": "Campeonato de Portugal - J14",
+        "visitado": "Tirsense",
+        "visitante": "Rebordosa",
+        "hora": null,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ],
+        "nota": "Data provisória; hora por confirmar na FPF"
+      },
+      {
+        "data": "2027-01-24",
+        "competicao": "Campeonato de Portugal - J15",
+        "visitado": "Rebordosa",
+        "visitante": "Chaves B",
+        "hora": null,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ],
+        "nota": "Data provisória; hora por confirmar na FPF"
+      },
+      {
+        "data": "2027-01-30",
+        "competicao": "Campeonato de Portugal - J16",
+        "visitado": "Vila Meã",
+        "visitante": "Rebordosa",
+        "hora": null,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ],
+        "nota": "Data provisória; hora por confirmar na FPF"
+      },
+      {
+        "data": "2027-02-07",
+        "competicao": "Campeonato de Portugal - J17",
+        "visitado": "Rebordosa",
+        "visitante": "Os Limianos",
+        "hora": null,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ],
+        "nota": "Data provisória; hora por confirmar na FPF"
+      },
+      {
+        "data": "2027-02-14",
+        "competicao": "Campeonato de Portugal - J18",
+        "visitado": "Rebordosa",
+        "visitante": "Ponte da Barca",
+        "hora": null,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ],
+        "nota": "Data provisória; hora por confirmar na FPF"
+      },
+      {
+        "data": "2027-02-21",
+        "competicao": "Campeonato de Portugal - J19",
+        "visitado": "Vinhais",
+        "visitante": "Rebordosa",
+        "hora": null,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ],
+        "nota": "Data provisória; hora por confirmar na FPF"
+      },
+      {
+        "data": "2027-02-28",
+        "competicao": "Campeonato de Portugal - J20",
+        "visitado": "Rebordosa",
+        "visitante": "Celoricense",
+        "hora": null,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ],
+        "nota": "Data provisória; hora por confirmar na FPF"
+      },
+      {
+        "data": "2027-03-07",
+        "competicao": "Campeonato de Portugal - J21",
+        "visitado": "Brito SC",
+        "visitante": "Rebordosa",
+        "hora": null,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ],
+        "nota": "Data provisória; hora por confirmar na FPF"
+      },
+      {
+        "data": "2027-03-14",
+        "competicao": "Campeonato de Portugal - J22",
+        "visitado": "Rebordosa",
+        "visitante": "SC Braga B",
+        "hora": null,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ],
+        "nota": "Data provisória; hora por confirmar na FPF"
+      },
+      {
+        "data": "2027-03-21",
+        "competicao": "Campeonato de Portugal - J23",
+        "visitado": "Maia Lidador",
+        "visitante": "Rebordosa",
+        "hora": null,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ],
+        "nota": "Data provisória; hora por confirmar na FPF"
+      },
+      {
+        "data": "2027-04-04",
+        "competicao": "Campeonato de Portugal - J24",
+        "visitado": "Rebordosa",
+        "visitante": "Bragança",
+        "hora": null,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ],
+        "nota": "Data provisória; hora por confirmar na FPF"
+      },
+      {
+        "data": "2027-04-11",
+        "competicao": "Campeonato de Portugal - J25",
+        "visitado": "Montalegre",
+        "visitante": "Rebordosa",
+        "hora": null,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ],
+        "nota": "Data provisória; hora por confirmar na FPF"
+      },
+      {
+        "data": "2027-04-18",
+        "competicao": "Campeonato de Portugal - J26",
+        "visitado": "Rebordosa",
+        "visitante": "Maria da Fonte",
+        "hora": null,
+        "estado": "Fonte única",
+        "fontes": [
+          {
+            "url": "https://pt.besoccer.com/time/jogos/rebordosa",
+            "nome": "BeSoccer (agregador)",
+            "consultado_em": "2026-12-07"
+          }
+        ],
+        "nota": "Data provisória; hora por confirmar na FPF"
+      }
+    ],
+    "nota": "Confirmar no portal da FPF antes de publicar."
+  },
+  "19_contactos": {
+    "morada": {
+      "valor": "Av. Rebordosa Atlético Clube, 224, 4585-868 Rebordosa, Paredes",
+      "estado": "Fonte única",
+      "fontes": [
+        {
+          "url": "https://www.iberinform.pt/empresa/62002502/rebordosa-atletico-clube",
+          "nome": "Iberinform",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    "nif": {
+      "valor": "501539719",
+      "estado": "Fonte única",
+      "fontes": [
+        {
+          "url": "https://www.iberinform.pt/empresa/62002502/rebordosa-atletico-clube",
+          "nome": "Iberinform",
+          "consultado_em": "2026-12-07"
+        }
+      ]
+    },
+    "telefone": {
+      "valor": null,
+      "estado": "A confirmar pela direção",
+      "fontes": []
+    },
+    "email": {
+      "valor": null,
+      "estado": "A confirmar pela direção",
+      "fontes": []
+    },
+    "website": {
+      "valor": null,
+      "estado": "A confirmar pela direção",
+      "fontes": []
+    },
+    "instagram": {
+      "valor": "@rebordosa_ac",
+      "estado": "A confirmar pela direção",
+      "fontes": [],
+      "nota": "Indicado no pedido do clube"
+    },
+    "facebook": {
+      "valor": null,
+      "estado": "A confirmar pela direção",
+      "fontes": [
+        {
+          "url": "https://www.abola.pt/noticias/sc-braga-jogo-da-taca-sera-em-rebordosa-2023101115012464408",
+          "nome": "A Bola, 11 out 2023",
+          "consultado_em": "2026-12-07"
+        }
+      ],
+      "nota": "A página existe e é usada para comunicados; URL não verificado"
+    },
+    "linkedin": {
+      "valor": null,
+      "estado": "A confirmar pela direção",
+      "fontes": []
+    }
+  },
+  "20_inscricoes_captacoes": {
+    "valor": null,
+    "estado": "A confirmar pela direção",
+    "fontes": [],
+    "nota": "Sem informação pública sobre inscrições, captações, quotas ou mensalidades"
+  }
+}
